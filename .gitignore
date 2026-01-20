@@ -3,6 +3,9 @@
 ##
 ## Get latest from `dotnet new gitignore`
 
+# Document files to be ingested
+DocStore/
+
 # dotenv files
 .env
 
